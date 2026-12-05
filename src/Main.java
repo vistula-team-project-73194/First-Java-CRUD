@@ -25,7 +25,6 @@ public class Main {
             System.out.print("Choose option: ");
             int choice = scanner.nextInt();
             scanner.nextLine();
-            System.out.println("");
 
             switch (choice) {
 
